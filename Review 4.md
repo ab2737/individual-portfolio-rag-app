@@ -85,58 +85,83 @@ been made and corrected and thinks everything seems good
 
 ### Application Overview
 
-The Academic Assistant helps NJIT students find information
-about official transcripts and academic calendars.
+The Financial Analyst Assistant helps users understand financial
+concepts related to profitability, financial ratios, budgeting,
+revenue forecasting, and cash flow.
 
-The application imports three public NJIT Registrar notes
-and uses word-based retrieval with cosine similarity to
-identify relevant passages.
+The application imports five financial reference notes from
+OpenStax finance and accounting textbooks. It uses word-based
+vector retrieval and cosine similarity to identify relevant passages.
 
-Supported answers include citations that allow users to
-verify information directly through NJIT's website.
+Supported answers include citations that allow users to verify
+information directly through the original educational sources.
+
+### Technical Design Choice
+
+I chose vector-based retrieval instead of a graph database because
+the application searches a small collection of independent financial
+concepts without requiring complex relationships between them.
+
+This approach reduces hosting requirements and allows the
+application to operate directly within the browser.
 
 ### Peer Evaluation
 
 **Reviewer:** Bryan Fontanez
 
-The peer evaluation included a supported question and an
-unsupported question to examine retrieval accuracy,
-citation reliability, and application limitations.
+Bryan evaluated the Financial Analyst Assistant. 
+He recommended moving the assistant
+to a separate page to improve navigation.
 
-| Test Question | Expected Result | Initial Result | Retest Result |
-|---|---|---|---|
-| Where can I order an official transcript? | National Student Clearinghouse (REG-1) | Found the result | Found the result |
-| What is the transcript fee? | Insufficient information | Found the result | Found the result |
+After implementing his feedback, I further developed the application
+into a Financial Analyst Assistant to better align it with my
+target career.
 
 ### Improvements Implemented
 
-I moved the Academic Assistant into its own dedicated
-page to improve navigation and usability.
+- Moved the assistant into a standalone HTML page.
+- Replaced Registrar notes with five financial reference notes.
+- Added financial ratios, forecasting, budgeting, and cash flow concepts.
+- Updated source citations and retrieval evaluation questions.
+- Added retrieval scores and passage identifiers to supported answers.
+- Preserved browser storage and duplicate-import prevention.
 
-The application preserves its source records, browser
-storage, retrieval logic, citations, and evaluation tools.
+These improvements make the application more relevant to financial
+analysts while maintaining transparent and verifiable answers.
 
-### Evaluation and Retest
+### Evaluation Results
 
-The assistant includes six retrieval and citation checks,
-covering four supported questions and two unsupported
-questions.
+| Test Question | Expected Result | Local Test Result |
+|---|---|---|
+| How do I calculate gross profit margin? | FIN-1 | PASS |
+| What is the current ratio? | FIN-2 | PASS |
+| What is revenue forecasting? | FIN-3 | PASS |
+| What is budget variance analysis? | FIN-4 | PASS |
+| What is a cash flow statement? | FIN-5 | PASS |
+| How do I predict future sales? | FIN-3 | PASS |
+| What is the price of Apple stock today? | Insufficient information | PASS |
+| What will Tesla revenue be next year? | Insufficient information | PASS |
 
-The updated standalone assistant passed all six checks
-during local JavaScript testing.
+The updated Financial Analyst Assistant passed all eight retrieval
+and citation checks during local JavaScript testing.
 
-[Insert the actual hosted evaluation and peer retest results.]
+Repeated imports maintained five indexed notes without creating
+duplicates.
 
 ### Limitations
 
-- The application currently contains only three Registrar notes.
-- Word-based retrieval may struggle with unfamiliar wording.
-- The assistant cannot answer questions unsupported by its sources.
-- Imported notes are stored locally within the user's browser.
+- The application currently contains five financial reference notes.
+- Word-based retrieval may struggle with unfamiliar terminology.
+- The assistant does not provide real-time market data.
+- Unsupported questions receive an insufficient-information response.
+- Imported notes are stored locally in the user's browser.
+- The application retrieves source passages rather than generating
+  responses through a large language model.
 
 ### Evidence
 
-- [Academic Assistant Code](https://github.com/ab2737/angelo-selfhost-cicd/blob/main/portfolio/assistant.html)
+- [Live Financial Analyst Assistant](https://angelobustamanteselfhost.com/portfolio/assistant.html)
+- [Financial Analyst Assistant Code](https://github.com/ab2737/angelo-selfhost-cicd/blob/main/portfolio/assistant.html)
 - [Assistant Commit History](https://github.com/ab2737/angelo-selfhost-cicd/commits/main/portfolio/assistant.html)
 - [Source and Import Records](https://angelobustamanteselfhost.com/portfolio/assistant.html#sources)
 - [Retrieval Checks](https://angelobustamanteselfhost.com/portfolio/assistant.html#checks)
@@ -144,17 +169,21 @@ during local JavaScript testing.
 
 ## 3. Personal Contribution and Reflection
 
-I developed and maintained my portfolio and Academic Assistant,
-conducted career research, documented my projects, and used
-peer feedback to improve the overall user experience.
+I developed and maintained my financial analyst portfolio and
+retrieval assistant, conducted career research, documented my
+projects, and incorporated peer feedback to improve usability.
 
-I used ChatGPT to assist with HTML development, troubleshooting,
-and organizing documentation. I reviewed and implemented the
-changes through GitHub.
+I transformed the original Academic Assistant into a Financial
+Analyst Assistant to better demonstrate my interests in financial
+analysis, data retrieval, budgeting, and forecasting.
 
-This review helped me understand the importance of user
-feedback, clear navigation, reliable source citations,
-and testing improvements before completing a release.
+I used ChatGPT to assist with HTML development, JavaScript,
+troubleshooting, and documentation. I reviewed and implemented
+the changes through GitHub.
+
+This project helped me understand the importance of reliable
+financial sources, data accuracy, user feedback, transparent
+citations, and evaluating application performance before release.
 
 ## Final Status
 
