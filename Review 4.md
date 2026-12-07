@@ -97,8 +97,8 @@ citation reliability, and application limitations.
 
 | Test Question | Expected Result | Initial Result | Retest Result |
 |---|---|---|---|
-| Where can I order an official transcript? | National Student Clearinghouse (REG-1) | [Actual result] | [Actual result] |
-| What is the transcript fee? | Insufficient information | [Actual result] | [Actual result] |
+| Where can I order an official transcript? | National Student Clearinghouse (REG-1) | Found the result | Found the result |
+| What is the transcript fee? | Insufficient information | Found the result | Found the result |
 
 ### Improvements Implemented
 
