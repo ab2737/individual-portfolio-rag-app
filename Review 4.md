@@ -1,13 +1,21 @@
-# Review 4 — Improve | Angelo Bustamante
+## Review 4 - Improve
 
-## Project Links
+### Individual Portfolio and RAG Application
 
+- [Complete Review 4 Record](https://github.com/ab2737/angelo-selfhost-cicd/blob/main/REVIEW-4.md)
 - [Live Portfolio](https://angelobustamanteselfhost.com/portfolio/)
-- [Academic Assistant](https://angelobustamanteselfhost.com/portfolio/assistant.html)
-- [Source Code](https://github.com/ab2737/angelo-selfhost-cicd)
-- [Individual Project Record](https://github.com/ab2737/individual-portfolio-rag-app)
-- [Previous Review](https://github.com/ab2737/angelo-selfhost-cicd/blob/main/REVIEW-3.md)
-- [Retrieval Evaluation](https://angelobustamanteselfhost.com/portfolio/assistant.html#checks)
+- [Live Academic Assistant](https://angelobustamanteselfhost.com/portfolio/assistant.html)
+- [Source Code Repository](https://github.com/ab2737/angelo-selfhost-cicd)
+- [Peer Feedback and Improvements](https://github.com/ab2737/angelo-selfhost-cicd/issues)
+- [Application Evaluation](https://angelobustamanteselfhost.com/portfolio/assistant.html#checks)
+
+### Personal Contribution
+
+I improved my financial analyst portfolio based on feedback
+from Bryan Fontanez, added professional experience and
+leadership sections, and moved the Academic Assistant to
+a standalone page. I documented the improvements, peer
+feedback, and evaluation results in my Review 4 record.
 
 ## 1. Portfolio and Career Research
 
