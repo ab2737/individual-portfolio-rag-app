@@ -4,7 +4,7 @@
 
 - [Complete Review 4 Record](https://github.com/ab2737/angelo-selfhost-cicd/blob/main/REVIEW-4.md)
 - [Live Portfolio](https://angelobustamanteselfhost.com/portfolio/)
-- [Live Academic Assistant](https://angelobustamanteselfhost.com/portfolio/assistant.html)
+- [Live Financial Analyst Assistance](https://angelobustamanteselfhost.com/portfolio/assistant.html)
 - [Source Code Repository](https://github.com/ab2737/angelo-selfhost-cicd)
 - [Peer Feedback and Improvements](https://github.com/ab2737/angelo-selfhost-cicd/issues)
 - [Application Evaluation](https://angelobustamanteselfhost.com/portfolio/assistant.html#checks)
