@@ -13,7 +13,7 @@
 
 I improved my financial analyst portfolio based on feedback
 from Bryan Fontanez, added professional experience and
-leadership sections, and moved the Academic Assistant to
+leadership sections, and moved the Financial Analyst Assistant to
 a standalone page. I documented the improvements, peer
 feedback, and evaluation results in my Review 4 record.
 
@@ -50,7 +50,7 @@ Bryan recommended two improvements:
 
 1. Add an experience and leadership section showing my
    professional experience and student organization involvement.
-2. Move the Academic Assistant to a separate page accessible
+2. Move the Financial Analyst Assistant to a separate page accessible
    through the Projects section.
 
 ### Improvements Implemented
@@ -63,7 +63,7 @@ I emphasized budgeting, financial reporting, quantitative
 analysis, and data validation because these skills are
 relevant to financial analyst positions.
 
-I also moved the Academic Assistant into a standalone
+I also moved the Financial Analyst Assistant into a standalone
 HTML page that opens in a new browser tab. This keeps
 the portfolio focused on my professional qualifications
 while maintaining access to the complete application.
