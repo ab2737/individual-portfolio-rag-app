@@ -1,5 +1,5 @@
 # Review 1 - Plan - Individual Portfolio + Individual RAG App
-
+https://angelobustamanteselfhost.com/portfolio/ 
 [Individual record — original PDF](<Review 1 - Plan - Individual Portfolio + Individual RAG App.pdf>)
 
 The original PDF is preserved unchanged. The assignment requirements below are reproduced as provided.
